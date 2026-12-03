@@ -1,6 +1,6 @@
 # SortByWeightButton
 
-BepInEx plugin for Valheim. Adds a W button under Quick Stack Store's S button that sorts your inventory by weight (heaviest first, from the bottom-left slot), and adds hover text to the S, R, Q and favorite buttons. See `package/README.md` for what it does and its settings.
+BepInEx plugin for Valheim. Adds a W button under [Quick Stack Store](https://thunderstore.io/c/valheim/p/Goldenrevolver/Quick_Stack_Store_Sort_Trash_Restock/)'s S button that sorts your inventory by weight (heaviest first, from the bottom-left slot), and adds hover text to the S, R, Q and favorite buttons. See `package/README.md` for what it does and its settings.
 
 ## Build
 Needs Valheim and a BepInEx install (a Gale/r2modman profile works) for reference assemblies, and a C# compiler (Visual Studio Build Tools Roslyn `csc.exe`).

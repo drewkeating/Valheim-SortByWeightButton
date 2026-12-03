@@ -1,6 +1,6 @@
 # SortByWeightButton
 
-A small companion for **Quick Stack Store Sort Trash Restock**. It adds a **W** button under the S button that sorts your inventory by weight, and gives the little S, R and Q buttons hover text so you can tell what they do.
+A small companion for **[Quick Stack Store Sort Trash Restock](https://thunderstore.io/c/valheim/p/Goldenrevolver/Quick_Stack_Store_Sort_Trash_Restock/)**. It adds a **W** button under the S button that sorts your inventory by weight, and gives the little S, R and Q buttons hover text so you can tell what they do.
 
 ## What it does
 - **W button:** sits right under the S button, with the same look and hover highlight. Click it to sort your inventory by weight, heaviest stack first. Items fill from the bottom-left slot, left to right, then up a row, the same way the game fills your inventory.
@@ -21,12 +21,12 @@ A small companion for **Quick Stack Store Sort Trash Restock**. It adds a **W** 
 
 ## Requirements and notes
 - **Client side only.** The server needs nothing from this mod. Install it for each player who wants it.
-- Requires **Quick Stack Store Sort Trash Restock** by Goldenrevolver. Tested with 1.4.16 and Valheim 1.0.30.
+- Requires **[Quick Stack Store Sort Trash Restock](https://thunderstore.io/c/valheim/p/Goldenrevolver/Quick_Stack_Store_Sort_Trash_Restock/)** by Goldenrevolver (a Thunderstore mod; it is not on Hexium). Tested with 1.4.16 and Valheim 1.0.30.
 - The mod reaches into Quick Stack Store by reflection. If a future version changes the parts it uses, the mod writes a warning to the BepInEx log and does nothing, instead of breaking the game.
 - Look for `Sort By Weight Button 1.0.0 loaded.` in `BepInEx/LogOutput.log` to see that it is running.
 
 ## Credits
-Quick Stack Store Sort Trash Restock is by Goldenrevolver. This mod contains none of its code.
+[Quick Stack Store Sort Trash Restock](https://thunderstore.io/c/valheim/p/Goldenrevolver/Quick_Stack_Store_Sort_Trash_Restock/) is by Goldenrevolver. This mod contains none of its code.
 
 ## License
 GPL-3.0. Source code is linked from this mod's website.
