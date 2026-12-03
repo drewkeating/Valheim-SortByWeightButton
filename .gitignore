@@ -1,0 +1,9 @@
+bin/
+obj/
+dist/
+*.dll
+*.zip
+*.rsp
+install.log
+*.bak
+install_job.ps1

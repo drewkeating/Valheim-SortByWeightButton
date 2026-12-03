@@ -1,0 +1,10 @@
+{
+    "name": "SortByWeightButton",
+    "version_number": "1.0.0",
+    "website_url": "https://github.com/drewkeating/Valheim-SortByWeightButton",
+    "description": "Adds a W button under Quick Stack Store's S button that sorts your inventory by weight, heaviest first. Also adds hover text to the S, R, Q and favorite buttons.",
+    "dependencies": [
+        "denikson-BepInExPack_Valheim-5.4.2360",
+        "Goldenrevolver-Quick_Stack_Store_Sort_Trash_Restock-1.4.16"
+    ]
+}
